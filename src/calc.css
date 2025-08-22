@@ -1,0 +1,22 @@
+.text{
+    color:red;
+    font-family:"Arial";
+}
+
+body{
+    background:linear-gradient(to right,#85c7f2,#7aa6c2,#6e8493,#636363);
+}
+    
+button{
+    background-color: #514caf; /* Green */
+    border: none;
+    color: rgb(25, 153, 182);
+    padding: 15px 32px;
+    text-align: center;
+    border-radius:50%;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
